@@ -18,7 +18,7 @@ ArmorStand Controller is an easy and intuitive way to manipulate Armor Stands!
 > To set the ArmorStand's name tag, you can click on the name tag item in the window. The window will close and will ask you for the name. You can use the character '&' to include colored text. If you wanted to remove the name tag, you can simply type remove and the name tag will disappear.
 > [Click Here](http://i.imgur.com/RqGt5K2.gifv) To View The Demonstration
 
-Supported Languages:
+**Supported Languages:**
 
     English (US)
     Deutsche
@@ -28,17 +28,17 @@ Supported Languages:
     Português
 
 
-Permissions:
+**Permissions:**
 
     armorstandcontroller.access | Allows the controller to be opened
     armorstandcontroller.admin  | Allows access to admin switches
 
-Support: You can request a supported plugin in our discord!
+**Support:** You can request a supported plugin in our discord!
 
     PlotSquared
 
 
-Coming Soon:
+**Coming Soon:**
 
     More Languages
     Source Code
