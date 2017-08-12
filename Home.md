@@ -16,11 +16,12 @@ To move an ArmorStand you can click on the EnderPearl button. The window will cl
 [Click Here](http://i.imgur.com/azSn3Dl.gifv) To View The Demonstration
 
 Position and Angles can be fine tuned by using the wool. The wools color represents an axis RED = X, GREEN = Y, BLUE = Z. You can either right click to increase or left click to decrease that value. The gray and green dye items represent togglable values. Green being enabled and gray being disabled.
+
 [Click Here](http://i.imgur.com/7uqqi2W.gifv) To View The Demonstration
 
-To set the ArmorStand's name tag, you can click on the name tag item in the window. The window will close and will ask you for the name. You can use the character '&' to include colored text. If you wanted to remove the name tag, you can simply type remove and the name tag will disappear.
+    To set the ArmorStand's name tag, you can click on the name tag item in the window. The window will close and will ask you for the name. You can use the character '&' to include colored text. If you wanted to remove the name tag, you can simply type remove and the name tag will disappear.
 
-[Click Here](http://i.imgur.com/RqGt5K2.gifv) To View The Demonstration
+    [Click Here](http://i.imgur.com/RqGt5K2.gifv) To View The Demonstration
 
 Supported Languages:
 
