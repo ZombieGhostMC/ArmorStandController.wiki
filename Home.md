@@ -1,12 +1,12 @@
-[SPOILER="Armor and Hand Slots"][/SPOILER]Introduction:
+
+**Introduction:**
 ArmorStand Controller is an easy and intuitive way to manipulate Armor Stands!
 
-Instructions:
-[SPOILER="Placing equipment on the ArmorStand"]
+**Instructions:**
 To place equipment you must be holding the item you want to equip. You can move items around in your inventory so you don't have to close the controller to switch items. Once you have the item you want to equip in your hand, right click on the slot you wish to equip too.
 
-Click Here To View The Demonstration
-[/SPOILER]
+![Demo](http://i.imgur.com/yOr1YNJ.gifv)
+
 [SPOILER="Coloring armor on the ArmorStand"]
 To color equipment, you can left click on any armor slot. If there is no leather armor equipped it will automatically create some. You can then choose to use the RGB dials to customize a color or choose from already defined preset. There are 343 possible colors!
 
