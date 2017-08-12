@@ -5,28 +5,23 @@ ArmorStand Controller is an easy and intuitive way to manipulate Armor Stands!
 **Instructions:**
 To place equipment you must be holding the item you want to equip. You can move items around in your inventory so you don't have to close the controller to switch items. Once you have the item you want to equip in your hand, right click on the slot you wish to equip too.
 
-![Demo](http://i.imgur.com/yOr1YNJ.gifv)
+[Click Here](http://i.imgur.com/yOr1YNJ.gifv) To View The Demonstration
 
-[SPOILER="Coloring armor on the ArmorStand"]
 To color equipment, you can left click on any armor slot. If there is no leather armor equipped it will automatically create some. You can then choose to use the RGB dials to customize a color or choose from already defined preset. There are 343 possible colors!
 
-Click Here To View The Demonstration
-[/SPOILER]
-[SPOILER="Moving and cloning the ArmorStand"]
+[Click Here](http://i.imgur.com/aQzglyH.gifv) To View The Demonstration
+
 To move an ArmorStand you can click on the EnderPearl button. The window will close and the ArmorStand will teleport to the block you are looking at and mimic the direction you are looking at. You can lock and unlock axis by typing the axis you would like to lock or unlock. Once done you can type done and you will be unhooked from the ArmorStand. To copy the ArmorStand you would click on TheEyeOfEnder. The copy system is exactly the same as the repositioning system and the instructions for the move system also applies here as well.
 
-Click Here To View The Demonstration
-[/SPOILER]
-[SPOILER="Edit ArmorStand's variables, position, or angles"]
-Position and Angles can be fine tuned by using the wool. The wools color represents an axis RED = X, GREEN = Y, BLUE = Z. You can either right click to increase or left click to decrease that value. The gray and green dye items represent togglable values. Green being enabled and gray being disabled.
+[Click Here](http://i.imgur.com/azSn3Dl.gifv) To View The Demonstration
 
-Click Here To View The Demonstration
-[/SPOILER]
-[SPOILER="Setting ArmorStand's name tag"]
+Position and Angles can be fine tuned by using the wool. The wools color represents an axis RED = X, GREEN = Y, BLUE = Z. You can either right click to increase or left click to decrease that value. The gray and green dye items represent togglable values. Green being enabled and gray being disabled.
+[Click Here](http://i.imgur.com/7uqqi2W.gifv) To View The Demonstration
+
 To set the ArmorStand's name tag, you can click on the name tag item in the window. The window will close and will ask you for the name. You can use the character '&' to include colored text. If you wanted to remove the name tag, you can simply type remove and the name tag will disappear.
 
-Click Here To View The Demonstration
-[/SPOILER]
+[Click Here](http://i.imgur.com/RqGt5K2.gifv) To View The Demonstration
+
 Supported Languages:
 
     English (US)
